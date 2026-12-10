@@ -1,0 +1,9 @@
+{
+  "name": "KUKIRIN DASH — G2 Master",
+  "short_name": "KUKIRIN DASH",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#070b13",
+  "theme_color": "#070b13",
+  "description": "Tableau de bord GPS personnel pour KuKirin G2 Master"
+}
